@@ -20,6 +20,7 @@ This Repo archives the Assets from the Game: Brown Dust 2. More focused on the S
   - [Costume Faces](#costume-faces)
   - [Costume Icons](#costume-icons)
   - [Costume Skill Faces](#costume-skill-faces)
+  - [GUI Icons](#gui-icons)
   - [Skill Cutscene Backgrounds](#skill-cutscene-backgrounds)
   - [Skill Icons](#skill-icons)
   - [Speech Bubble Faces](#speech-bubble-faces)
@@ -147,6 +148,16 @@ All faces of the costumes used in the battle after a skill has been activated.
 Those faces are only from playable costumes, skins, temporary companions or summons.
 
 [Go to Costume Skill Faces](assets/ui/costume_skill_face/)
+
+### GUI Icons
+
+<img src="readmeImages/ui_gui_icon_example.png" style="display: block; margin-left: auto; margin-right: auto">  
+
+<br>
+
+GUI Icons used mostly for the main menu and some submenus. Event specific button textures are not included here.
+
+[Go to GUI Icons](assets/ui/gui_icons/)
 
 ### Skill Cutscene Backgrounds
 
