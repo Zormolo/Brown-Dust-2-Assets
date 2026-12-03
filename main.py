@@ -39,15 +39,15 @@ def searchBundlePaths( path, deeps = 0 ):
 #######################################################################################################################
 
 if __name__ == '__main__':
-  # decodedBundleStrings = decode_catalog_key_data_strings( CATALOG_FILE_PATH )
+  decodedBundleStrings = decode_catalog_key_data_strings( CATALOG_FILE_PATH )
   # makeBundleJson( decodedBundleStrings, True )
   # skillIconFolderNames = filterSkillIconBundles( decodedBundleStrings )
-  # guiIconFolderNames = filterGuiIconBundles( decodedBundleStrings )
+  guiIconFolderNames = filterGuiIconBundles( decodedBundleStrings )
 
   #filter for specific Assets need to run before
-  # searchBundlePaths( r'E:\\Gamfs_BrownDust II' )
+  searchBundlePaths( r'E:\\Gamfs_BrownDust II' )
 
   # extractAssets( assetFolderPaths, EXTRACTION_FOLDER_PATH )
   # extractSkillIcons( skillIconFolderPaths )
   mapFilesToAssetFolder( EXTRACTION_FOLDER_PATH, Path( "assets" ), False )
-  # extractGuiIcons( guiIconFolderPaths )
+  extractGuiIcons( guiIconFolderPaths )

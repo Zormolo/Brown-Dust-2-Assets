@@ -43,7 +43,7 @@ def copyBundleFolders( guiIconFolderPaths ):
 def removedExcessFolderEntries():
   for entry in os.listdir( guiIconAssetFolderPath ):
     currentEntryPath = Path( guiIconAssetFolderPath, entry )
-    if ( "Uncompressed-GUI1" in entry ):
+    if ( "Uncompressed-GUI1" in entry or "_#" in entry ):
       os.remove( currentEntryPath )
 
   shutil.rmtree( guiIconContainerPath )
