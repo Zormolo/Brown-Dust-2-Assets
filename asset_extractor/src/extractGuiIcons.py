@@ -12,7 +12,7 @@ guiIconAssetFolderPath = Path( '.', 'assets', 'ui', 'gui_icons' )
 def filterGuiIconBundles( decodedBundleStrings ):
   list = []
   for bundleString in decodedBundleStrings:
-    if ( "/atlas/gui1.sprite" in bundleString ) or ( "ui/texture/gui1" in bundleString ):
+    if ( "/icongui" in bundleString ) or ( "/gui1" in bundleString ):
       list.append( bundleString.split( '_' )[ -1 ] )
   return list
 
@@ -43,7 +43,7 @@ def copyBundleFolders( guiIconFolderPaths ):
 def removedExcessFolderEntries():
   for entry in os.listdir( guiIconAssetFolderPath ):
     currentEntryPath = Path( guiIconAssetFolderPath, entry )
-    if ( "Uncompressed-GUI1" in entry or "_#" in entry ):
+    if ( "Uncompressed" in entry or "_#" in entry ):
       os.remove( currentEntryPath )
 
   shutil.rmtree( guiIconContainerPath )

@@ -49,5 +49,5 @@ if __name__ == '__main__':
 
   # extractAssets( assetFolderPaths, EXTRACTION_FOLDER_PATH )
   # extractSkillIcons( skillIconFolderPaths )
-  mapFilesToAssetFolder( EXTRACTION_FOLDER_PATH, Path( "assets" ), False )
+  # mapFilesToAssetFolder( EXTRACTION_FOLDER_PATH, Path( "assets" ), False )
   extractGuiIcons( guiIconFolderPaths )
