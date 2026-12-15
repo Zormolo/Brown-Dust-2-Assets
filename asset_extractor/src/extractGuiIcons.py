@@ -12,7 +12,7 @@ guiIconAssetFolderPath = Path( '.', 'assets', 'ui', 'gui_icons' )
 def filterGuiIconBundles( decodedBundleStrings ):
   list = []
   for bundleString in decodedBundleStrings:
-    if ( "/icongui" in bundleString ) or ( "/gui1" in bundleString ):
+    if ( "/icongui" in bundleString ) or ( "/gui1" in bundleString ) or ( "/rangegui" in bundleString ):
       list.append( bundleString.split( '_' )[ -1 ] )
   return list
 
