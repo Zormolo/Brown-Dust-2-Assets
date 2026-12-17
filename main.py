@@ -28,10 +28,8 @@ def searchBundlePaths( path, deeps = 0 ):
     if os.path.isdir( currentPath ):
       if not skillIconFolderNames == None and entry in skillIconFolderNames:
         skillIconFolderPaths.append( currentPath )
-        continue
       if not guiIconFolderNames == None and entry in guiIconFolderNames:
         guiIconFolderPaths.append( currentPath )
-        continue
       if deeps == 0:
         assetFolderPaths.append( currentPath )
       searchBundlePaths( currentPath, deeps + 1 )
@@ -40,14 +38,13 @@ def searchBundlePaths( path, deeps = 0 ):
 
 if __name__ == '__main__':
   decodedBundleStrings = decode_catalog_key_data_strings( CATALOG_FILE_PATH )
-  # makeBundleJson( decodedBundleStrings, True )
-  # skillIconFolderNames = filterSkillIconBundles( decodedBundleStrings )
+  makeBundleJson( decodedBundleStrings, True )
+  skillIconFolderNames = filterSkillIconBundles( decodedBundleStrings )
   guiIconFolderNames = filterGuiIconBundles( decodedBundleStrings )
 
   #filter for specific Assets need to run before
   searchBundlePaths( r'E:\\Gamfs_BrownDust II' )
-
   # extractAssets( assetFolderPaths, EXTRACTION_FOLDER_PATH )
-  # extractSkillIcons( skillIconFolderPaths )
-  # mapFilesToAssetFolder( EXTRACTION_FOLDER_PATH, Path( "assets" ), False )
+  extractSkillIcons( skillIconFolderPaths )
+  mapFilesToAssetFolder( EXTRACTION_FOLDER_PATH, Path( "assets" ), False )
   extractGuiIcons( guiIconFolderPaths )
